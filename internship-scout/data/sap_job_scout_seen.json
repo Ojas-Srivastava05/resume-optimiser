@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:34:55.098216+00:00",
+  "updated_at": "2026-12-19T08:14:57.863306+00:00",
   "records": {
     "linkedin|delta system & software, inc.|sap abap + fiori + btp consultant|https://in.linkedin.com/jobs/view/sap-abap-%2b-fiori-%2b-btp-consultant-at-delta-system-software-inc-4427712696": {
       "send_count": 1,
@@ -642,9 +642,9 @@
       "last_sent_at": "2026-09-01T07:57:26.627231+00:00"
     },
     "linkedin|pwc acceleration center india|sap btp technical - senior associate|https://in.linkedin.com/jobs/view/sap-btp-technical-senior-associate-at-pwc-acceleration-center-india-4457760667": {
-      "send_count": 1,
+      "send_count": 2,
       "first_sent_at": "2026-09-01T07:57:26.627231+00:00",
-      "last_sent_at": "2026-09-01T07:57:26.627231+00:00"
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|schneider electric|senior erp developer i - sap abap consultant|https://in.linkedin.com/jobs/view/senior-erp-developer-i-sap-abap-consultant-at-schneider-electric-4432668599": {
       "send_count": 2,
@@ -1247,14 +1247,14 @@
       "last_sent_at": "2026-09-27T06:45:06.936619+00:00"
     },
     "linkedin|fusion consulting|sap btp consultant/developer|https://in.linkedin.com/jobs/view/sap-btp-consultant-developer-at-fusion-consulting-4467717428": {
-      "send_count": 1,
+      "send_count": 2,
       "first_sent_at": "2026-09-27T06:45:06.936619+00:00",
-      "last_sent_at": "2026-09-27T06:45:06.936619+00:00"
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|fusion consulting|sap btp consultant/developer|https://in.linkedin.com/jobs/view/sap-btp-consultant-developer-at-fusion-consulting-4467717430": {
-      "send_count": 1,
+      "send_count": 2,
       "first_sent_at": "2026-09-27T06:45:06.936619+00:00",
-      "last_sent_at": "2026-09-27T06:45:06.936619+00:00"
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|gyansys inc.|sap capm senior developer|https://in.linkedin.com/jobs/view/sap-capm-senior-developer%c2%a0-at-gyansys-inc-4469461260": {
       "send_count": 1,
@@ -1269,7 +1269,7 @@
     "linkedin|verso altima india pvt ltd ( group company of adroit infotech ltd )|sap btp developer|https://in.linkedin.com/jobs/view/sap-btp-developer-at-verso-altima-india-pvt-ltd-group-company-of-adroit-infotech-ltd-4471136056": {
       "send_count": 2,
       "first_sent_at": "2026-09-27T06:45:06.936619+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|artech l.l.c.|sap integration suite technical consultant|https://in.linkedin.com/jobs/view/sap-integration-suite-technical-consultant-at-artech-l-l-c-4466642792": {
       "send_count": 1,
@@ -1408,63 +1408,343 @@
     },
     "linkedin|aioteq global technologies pvt ltd|sap btp capm & fiori consultant|https://in.linkedin.com/jobs/view/sap-btp-capm-fiori-consultant-at-aioteq-global-technologies-pvt-ltd-4503486362": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|centotech services private limited|sap ui5/fiori developer - sapui5, btp, cap|https://in.linkedin.com/jobs/view/sap-ui5-fiori-developer-sapui5-btp-cap-at-centotech-services-private-limited-4501438979": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|cgi|sap fiori / capm developer|https://in.linkedin.com/jobs/view/sap-fiori-capm-developer-at-cgi-4502202038": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|infosys|sap btp/fiori/ui5 consultant|https://in.linkedin.com/jobs/view/sap-btp-fiori-ui5-consultant-at-infosys-4501828818": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|infosys|sap ui5/fiori/capm consultant|https://in.linkedin.com/jobs/view/sap-ui5-fiori-capm-consultant-at-infosys-4483800407": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|clarus advisors|sap abap,ui5/fiori - senior consultant|https://in.linkedin.com/jobs/view/sap-abap-ui5-fiori-senior-consultant-at-clarus-advisors-4490309983": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|costco it|sap s4 hana fiori developer [t500-30327]|https://in.linkedin.com/jobs/view/sap-s4-hana-fiori-developer-t500-30327-at-costco-it-4498535096": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|globant|sap abap fiori developer tech|https://in.linkedin.com/jobs/view/sap-abap-fiori-developer-tech-at-globant-4498422099": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|lonza|s/4hana fiori and ui5 developer|https://in.linkedin.com/jobs/view/s-4hana-fiori-and-ui5-developer-at-lonza-4489009643": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|rohde & schwarz|senior abap & sap fiori/ui5 developer|https://in.linkedin.com/jobs/view/senior-abap-sap-fiori-ui5-developer-at-rohde-schwarz-4494994387": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|amazon web services (aws)|sap abap and btp developer, aws fintech|https://in.linkedin.com/jobs/view/sap-abap-and-btp-developer-aws-fintech-at-amazon-web-services-aws-4499295968": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap ui5 consultant|https://in.linkedin.com/jobs/view/sap-ui5-consultant-at-deloitte-4494791047": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap ui5 senior consultant|https://in.linkedin.com/jobs/view/sap-ui5-senior-consultant-at-deloitte-4494778531": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap ui5 senior consultant|https://in.linkedin.com/jobs/view/sap-ui5-senior-consultant-at-deloitte-4494782344": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|eyeglobal solutions pvt. ltd.|lead- sap fiori / ui5 developer|https://in.linkedin.com/jobs/view/lead-sap-fiori-ui5-developer-at-eyeglobal-solutions-pvt-ltd-4493882714": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|enterprise minds, inc|sap fiori developer|https://in.linkedin.com/jobs/view/sap-fiori-developer-at-enterprise-minds-inc-4495000957": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|gspann technologies, inc|gspann - sap fiori consultant|https://in.linkedin.com/jobs/view/gspann-sap-fiori-consultant-at-gspann-technologies-inc-4495892670": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|gyansys inc.|sap abap / btp / rap / cap consultant|https://in.linkedin.com/jobs/view/sap-abap-btp-rap-cap-consultant-at-gyansys-inc-4488657729": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|infosys|sap ui5/fiori consultant|https://in.linkedin.com/jobs/view/sap-ui5-fiori-consultant-at-infosys-4471302836": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|micron technology|senior sap ui5 / fiori developer|https://in.linkedin.com/jobs/view/senior-sap-ui5-fiori-developer-at-micron-technology-4483646193": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|rapsys tech solutions|sap fiori consultant|https://in.linkedin.com/jobs/view/sap-fiori-consultant-at-rapsys-tech-solutions-4502144283": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|talent basket|sap fiori consultant|https://in.linkedin.com/jobs/view/sap-fiori-consultant-at-talent-basket-4501474691": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|tap growth ai|sap fiori consultant|https://in.linkedin.com/jobs/view/sap-fiori-consultant-at-tap-growth-ai-4501434590": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|vgreen technology solutions (vgreentek)|sap abap btp consultant- kochi/kottayam|https://in.linkedin.com/jobs/view/sap-abap-btp-consultant-kochi-kottayam-at-vgreen-technology-solutions-vgreentek-4498106907": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|yash technologies|consultant - sap fiori job|https://in.linkedin.com/jobs/view/consultant-sap-fiori-job-at-yash-technologies-4492110907": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
-    "linkedin|deloitte|sap btp consultant|https://in.linkedin.com/jobs/view/sap-btp-consultant-at-deloitte-4492862222": {
+    "linkedin|gyansys inc.|gyansys - technical architect - sap abap/btp|https://in.linkedin.com/jobs/view/gyansys-technical-architect-sap-abap-btp-at-gyansys-inc-4490550308": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|solventum|senior sap fiori analyst|https://in.linkedin.com/jobs/view/senior-sap-fiori-analyst-at-solventum-4484494273": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ccs technologies it (p) ltd.|sap btp consultant|https://in.linkedin.com/jobs/view/sap-btp-consultant-at-ccs-technologies-it-p-ltd-4489415726": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap btp consultant|https://in.linkedin.com/jobs/view/sap-btp-consultant-at-deloitte-4492853434": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap btp extension developer (cloud)- tax technology services consultant ii|https://in.linkedin.com/jobs/view/sap-btp-extension-developer-cloud-tax-technology-services-consultant-ii-at-deloitte-4485750368": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap btp extension developer (cloud)- tax technology services consultant ii|https://in.linkedin.com/jobs/view/sap-btp-extension-developer-cloud-tax-technology-services-consultant-ii-at-deloitte-4485750363": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap btp senior consultant|https://in.linkedin.com/jobs/view/sap-btp-senior-consultant-at-deloitte-4492855318": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|infosys|sap btp consultant|https://in.linkedin.com/jobs/view/sap-btp-consultant-at-infosys-4471325010": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|mindset consulting, llc|junior sap btp full stack developer|https://in.linkedin.com/jobs/view/junior-sap-btp-full-stack-developer-at-mindset-consulting-llc-4494398672": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|ust|lead i - enterprise solutions(sap btp senior frontend developer)|https://in.linkedin.com/jobs/view/lead-i-enterprise-solutions-sap-btp-senior-frontend-developer-at-ust-4487152229": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
-    "linkedin|deloitte|sap plm technical(abap+plm) \u2013 consultant, technical transformation|https://in.linkedin.com/jobs/view/sap-plm-technical-abap%2bplm-%e2%80%93-consultant-technical-transformation-at-deloitte-4484833712": {
+    "linkedin|vois|sap btp cloud developer - vois|https://in.linkedin.com/jobs/view/sap-btp-cloud-developer-vois-at-vois-4501199026": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
-    "linkedin|deloitte|sap plm technical(abap+plm) \u2013 consultant, technical transformation|https://in.linkedin.com/jobs/view/sap-plm-technical-abap%2bplm-%e2%80%93-consultant-technical-transformation-at-deloitte-4484832839": {
+    "linkedin|vertex elite llc|sap btp capm developer|https://in.linkedin.com/jobs/view/sap-btp-capm-developer-at-vertex-elite-llc-4501459193": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|yash technologies|consultant - sap btp job|https://in.linkedin.com/jobs/view/consultant-sap-btp-job-at-yash-technologies-4492112848": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|acumeus solutions|sap abap developer - abap consultant|https://in.linkedin.com/jobs/view/sap-abap-developer-abap-consultant-at-acumeus-solutions-4502106093": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|acumeus solutions|sap abap developer - abap consultant|https://in.linkedin.com/jobs/view/sap-abap-developer-abap-consultant-at-acumeus-solutions-4502105127": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|bloomberg|senior sap abap software engineer - pune|https://in.linkedin.com/jobs/view/senior-sap-abap-software-engineer-pune-at-bloomberg-4495464272": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ccs technologies it (p) ltd.|associate consultant \u2013 sap abap|https://in.linkedin.com/jobs/view/associate-consultant-%e2%80%93-sap-abap-at-ccs-technologies-it-p-ltd-4489422483": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|deloitte|sap plm technical(abap+plm)\u2013 senior consultant, technical transformation|https://in.linkedin.com/jobs/view/sap-plm-technical-abap%2bplm-%e2%80%93-senior-consultant-technical-transformation-at-deloitte-4484832841": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|electrolux group|senior sap abap developer|https://in.linkedin.com/jobs/view/senior-sap-abap-developer-at-electrolux-group-4478545705": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ibm|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-ibm-4490478256": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ibm|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-ibm-4491601570": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ibm|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-ibm-4494838380": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ibm|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-ibm-4493878862": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|infosys|sap abap technical consultant|https://in.linkedin.com/jobs/view/sap-abap-technical-consultant-at-infosys-4495042857": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|last working day|sap abap bw consultant|https://in.linkedin.com/jobs/view/sap-abap-bw-consultant-at-last-working-day-4503911774": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
-    "linkedin|upl|sap workflow abap developer|https://in.linkedin.com/jobs/view/sap-workflow-abap-developer-at-upl-4500981422": {
+    "linkedin|rapsys tech solutions|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-rapsys-tech-solutions-4502347204": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|rapsys tech solutions|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-rapsys-tech-solutions-4502152085": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|rapsys tech solutions|sap fiori|https://in.linkedin.com/jobs/view/sap-fiori-at-rapsys-tech-solutions-4502134776": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|tap growth ai|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-tap-growth-ai-4502334592": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|tap growth ai|application developer-sap abap hana|https://in.linkedin.com/jobs/view/application-developer-sap-abap-hana-at-tap-growth-ai-4501434585": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|tap growth ai|sap fiori|https://in.linkedin.com/jobs/view/sap-fiori-at-tap-growth-ai-4501437481": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ust|developer iii - enterprise solutions - sap abap s/4hana consultant|https://in.linkedin.com/jobs/view/developer-iii-enterprise-solutions-sap-abap-s-4hana-consultant-at-ust-4495796504": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|welocity.ai|senior sap cpi consultant|https://in.linkedin.com/jobs/view/senior-sap-cpi-consultant-at-welocity-ai-4499817725": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|yash technologies|associate consultant - sap abap job|https://in.linkedin.com/jobs/view/associate-consultant-sap-abap-job-at-yash-technologies-4492523043": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|yash technologies|consultant - sap abap ewm job|https://in.linkedin.com/jobs/view/consultant-sap-abap-ewm-job-at-yash-technologies-4502352862": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|yash technologies|consultant - sap abap job|https://in.linkedin.com/jobs/view/consultant-sap-abap-job-at-yash-technologies-4502365256": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|mantle solutions|senior programmer- sap abap|https://in.linkedin.com/jobs/view/senior-programmer-sap-abap-at-mantle-solutions-4498255242": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|ibm|package consultant-sap hana basis|https://in.linkedin.com/jobs/view/package-consultant-sap-hana-basis-at-ibm-4488504563": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
     "linkedin|infosys|sap btp|https://in.linkedin.com/jobs/view/sap-btp-at-infosys-4501488172": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     },
-    "linkedin|infosys bpm|women's walkin hiring for sap abap|https://in.linkedin.com/jobs/view/women-s-walkin-hiring-for-sap-abap-at-infosys-bpm-4497386980": {
+    "linkedin|vivantify technology solutions india pvt. ltd.|sap ewm technical consultant \u2013 specialist|https://in.linkedin.com/jobs/view/sap-ewm-technical-consultant-%e2%80%93-specialist-at-vivantify-technology-solutions-india-pvt-ltd-4495923783": {
       "send_count": 1,
-      "first_sent_at": "2026-12-18T08:34:55.098151+00:00",
-      "last_sent_at": "2026-12-18T08:34:55.098151+00:00"
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|westernacher consulting|senior sap cloud integration (ci) consultant|https://in.linkedin.com/jobs/view/senior-sap-cloud-integration-ci-consultant-at-westernacher-consulting-4494494496": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|pwc acceleration center india|sap cpi -pipo - hyderabad|https://in.linkedin.com/jobs/view/sap-cpi-pipo-hyderabad-at-pwc-acceleration-center-india-4501600348": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
+    },
+    "linkedin|tech data apac|sap abap development lead|https://in.linkedin.com/jobs/view/sap-abap-development-lead-at-tech-data-apac%e2%80%8b-4494568035": {
+      "send_count": 1,
+      "first_sent_at": "2026-12-19T08:14:57.863209+00:00",
+      "last_sent_at": "2026-12-19T08:14:57.863209+00:00"
     }
   }
 }
